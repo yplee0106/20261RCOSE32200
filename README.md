@@ -5,3 +5,4 @@ This is for the COSE322 optional project.
 ## Commit Notes
 
 - Commit 1
+- Commit 2
